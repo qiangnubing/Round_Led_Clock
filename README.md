@@ -28,13 +28,13 @@
 
 板卡：
 
-需要自行加载板卡，开发板管理器增加网址：http://arduino.esp8266.com/stable/package_esp8266com_index.json。
+在开发板管理器增加网址：http://arduino.esp8266.com/stable/package_esp8266com_index.json。
 
 ![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/2.png "在这里输入图片标题")
 
 之后在开发板管理器中搜索ESP8266，点击安装ESP8266板卡。
 
-![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/blob/master/%E8%AF%B4%E6%98%8E/3.png "在这里输入图片标题")
+![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/3.png "在这里输入图片标题")
 
 最后选择对应ESP8266 MINI D1开发板的型号及参数。
 
