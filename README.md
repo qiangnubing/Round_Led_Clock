@@ -10,21 +10,39 @@
 2. 解决原版程序运行一段时间就会死机的问题。
 3. NTP服务器改为了国内的服务器(阿里云)，连接更稳定。
 4. 增加了SmartConfig功能：首次运行可通过手机设置WIFI名称和密码。
-5. 增加了一个电容按键：目前只用来实现重置WIFI名称和密码的功能，后续可增加其他功能。
+5. 增加了一个电容按键：目前只用来实现重置WIFI名称和密码功能，后续可增加其他功能。
 
 ### 硬件架构
 
 硬件列表：
 1. ESP8266 MINI D1开发板。
 2. TTP223电容触摸按键模块。
-3. 1米长WS2812灯带(1米60灯珠)。
+3. 1米WS2812灯带(1米60灯珠)。
 连接方式：
 
 ![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/1.png "在这里输入图片标题")
 
 ### 软件架构
 
-软件架构说明
+使用Arduino Ide 1.8.13版本进行开发。
+
+板卡：
+
+需要自行加载板卡，开发板管理器增加网址：http://arduino.esp8266.com/stable/package_esp8266com_index.json。
+
+![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/2.png "在这里输入图片标题")
+
+之后在开发板管理器中搜索ESP8266，点击安装ESP8266板卡。
+
+![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/blob/master/%E8%AF%B4%E6%98%8E/3.png "在这里输入图片标题")
+
+最后选择对应ESP8266 MINI D1开发板的型号及参数。
+
+![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/4.png "在这里输入图片标题")
+
+外部库：
+
+
 
 ### 使用说明
 
