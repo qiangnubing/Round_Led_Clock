@@ -28,21 +28,23 @@
 
 板卡：
 
-在开发板管理器增加网址：http://arduino.esp8266.com/stable/package_esp8266com_index.json，如下所示：
+在开发板管理器增加网址：http://arduino.esp8266.com/stable/package_esp8266com_index.json
 
 ![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/2.png "在这里输入图片标题")
 
-之后在开发板管理器中搜索ESP8266，点击安装ESP8266板卡，如下所示：
+之后在开发板管理器中搜索ESP8266，点击安装ESP8266板卡
 
 ![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/3.png "在这里输入图片标题")
 
-最后选择对应ESP8266 MINI D1开发板的型号及参数，如下所示：
+最后选择对应ESP8266 MINI D1开发板的型号及参数
 
 ![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/4.png "在这里输入图片标题")
 
 外部库：
 
+在库管理器中搜索"NTPClient"库，并安装
 
+![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/5.png "在这里输入图片标题")
 
 ### 使用说明
 
