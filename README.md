@@ -23,6 +23,10 @@
 
 ![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/1.png "在这里输入图片标题")
 
+ **供电方式：** 
+
+使用ESP8266 MINI D1开发板自带Micro-USB口进行供电，要求电源满足5V/2A功率。
+
 ### 软件架构
 
 使用Arduino IDE 1.8.13版本进行开发。
