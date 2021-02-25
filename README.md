@@ -26,7 +26,7 @@
 
 使用Arduino Ide 1.8.13版本进行开发。
 
-板卡：
+安装板卡：
 
 在开发板管理器增加网址：http://arduino.esp8266.com/stable/package_esp8266com_index.json
 
@@ -40,7 +40,7 @@
 
 ![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/4.png "在这里输入图片标题")
 
-外部库：
+安装库：
 
 在库管理器中搜索"NTPClient"库，并安装
 
