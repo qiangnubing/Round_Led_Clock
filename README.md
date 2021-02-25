@@ -1,8 +1,10 @@
 # 环形LED时钟
 
 #### 介绍
+
 原项目名称为"Round-Led-Clock",Github地址为：https://github.com/leonvandenbeukel/Round-LED-Clock
 本项目为"Round-Led-Clock"的改进版，主要改进和增加了以下功能：
+
 1、重构主程序及相关注释。
 2、解决原版程序运行一段时间就会死机的问题。
 3、NTP服务器改为了国内的服务器(阿里云)，连接更稳定。
