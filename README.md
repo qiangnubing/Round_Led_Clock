@@ -1,7 +1,7 @@
 # 环形LED时钟
 
 
-### 介绍
+### 项目介绍
 
 原项目名称为"Round-Led-Clock"，Github地址为：https://github.com/leonvandenbeukel/Round-LED-Clock
 
