@@ -18,6 +18,7 @@
 1. ESP8266 MINI D1开发板。
 2. TTP223电容触摸按键模块。
 3. 1米WS2812灯带(1米60灯珠)。
+
  **连接方式：** 
 
 ![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/1.png "在这里输入图片标题")
