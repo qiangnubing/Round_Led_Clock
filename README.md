@@ -1,6 +1,6 @@
 # 环形LED时钟
 
-视频简介：https://www.bilibili.com/video/BV1b54y187s4/
+观看该项目可点击视频：https://www.bilibili.com/video/BV1b54y187s4/
 
 ### 项目介绍
 
