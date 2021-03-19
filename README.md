@@ -52,9 +52,11 @@
 
  **安装库：** 
 
-在库管理器中搜索"NTPClient"库，并安装
+在库管理器中搜索"NTPClient" "FastLED"库，并安装
 
 ![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/5.png "在这里输入图片标题")
+
+![输入图片说明](https://gitee.com/lv_tong/Round_Led_Clock/raw/master/%E8%AF%B4%E6%98%8E/7.png "在这里输入图片标题")
 
 ### 使用说明
 
